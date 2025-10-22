@@ -1,0 +1,76 @@
+import React, { useState, useRef } from "react";
+import { Play, Pause, SkipForward, SkipBack, Repeat, Shuffle, Volume2 } from "lucide-react";
+import { Slider } from "@/components/ui/slider";
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+
+const songs = [
+  { title: "Song One", src: "/music/song1.mp3" },
+  { title: "Song Two", src: "/music/song2.mp3" },
+  { title: "Song Three", src: "/music/song3.mp3" },
+];
+
+export default function MusicPlayer() {
+  const [currentSongIndex, setCurrentSongIndex] = useState(0);
+  const [isPlaying, setIsPlaying] = useState(false);
+  const [volume, setVolume] = useState(50);
+  const [progress, setProgress] = useState(0);
+  const [isShuffled, setIsShuffled] = useState(false);
+  const [isRepeated, setIsRepeated] = useState(false);
+  const audioRef = useRef(new Audio(songs[currentSongIndex].src));
+
+  const playPauseHandler = () => {
+    if (isPlaying) {
+      audioRef.current.pause();
+    } else {
+      audioRef.current.play();
+    }
+    setIsPlaying(!isPlaying);
+  };
+
+  const skipHandler = (forward = true) => {
+    let newIndex = forward ? currentSongIndex + 1 : currentSongIndex - 1;
+    if (newIndex < 0) newIndex = songs.length - 1;
+    if (newIndex >= songs.length) newIndex = 0;
+    setCurrentSongIndex(newIndex);
+    audioRef.current.src = songs[newIndex].src;
+    if (isPlaying) audioRef.current.play();
+  };
+
+  const toggleShuffle = () => setIsShuffled(!isShuffled);
+  const toggleRepeat = () => setIsRepeated(!isRepeated);
+  const volumeChangeHandler = (value) => {
+    setVolume(value);
+    audioRef.current.volume = value / 100;
+  };
+
+  return (
+    <Card className="w-96 p-4 shadow-lg bg-gray-900 text-white">
+      <CardContent>
+        <h2 className="text-lg font-bold mb-2">{songs[currentSongIndex].title}</h2>
+        <Slider value={[progress]} max={100} onChange={setProgress} className="mb-4" />
+        <div className="flex justify-between items-center mb-2">
+          <Button variant="ghost" onClick={toggleShuffle}>
+            <Shuffle className={isShuffled ? "text-green-400" : ""} />
+          </Button>
+          <Button variant="ghost" onClick={() => skipHandler(false)}>
+            <SkipBack />
+          </Button>
+          <Button variant="ghost" onClick={playPauseHandler}>
+            {isPlaying ? <Pause /> : <Play />}
+          </Button>
+          <Button variant="ghost" onClick={() => skipHandler(true)}>
+            <SkipForward />
+          </Button>
+          <Button variant="ghost" onClick={toggleRepeat}>
+            <Repeat className={isRepeated ? "text-blue-400" : ""} />
+          </Button>
+        </div>
+        <div className="flex items-center gap-2">
+          <Volume2 />
+          <Slider value={[volume]} max={100} onChange={volumeChangeHandler} />
+        </div>
+      </CardContent>
+    </Card>
+  );
+}

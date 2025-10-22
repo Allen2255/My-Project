@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music Feedback Form</title>
+</head>
+<body style="background-color: #121212; color: white; font-family: Arial, sans-serif; text-align: center; padding: 50px;">
+
+  <header style="background-color: #1E1E1E; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+    <div style="font-size: 1.5em; font-weight: bold;">🎵 Allen George</div>
+    <nav style="display: flex; flex-wrap: wrap;">
+      <a href="index.html" style="color: white; text-decoration: none; margin: 0 15px; font-weight: bold;">Home</a>
+      <a href="addfriends.html" style="color: white; text-decoration: none; margin: 0 15px; font-weight: bold;">Add Friends</a>
+      <a href="Searchpage.html" style="color: white; text-decoration: none; margin: 0 15px; font-weight: bold;">Recommendations</a>
+      <a href="ai music recomendation page.html" style="color: white; text-decoration: none; margin: 0 15px; font-weight: bold;">Suggestions</a>
+      <a href="feedback form.html" style="color: white; text-decoration: none; margin: 0 15px; font-weight: bold;">Feedback</a>
+    </nav>
+  </header>
+
+  <h2>Help Us Improve Your Music Experience 🎵</h2>
+  <p>Provide additional feedback on this music suggestion</p>
+
+  <label for="toggle" style="display: block; margin-bottom: 10px;">Do you like this suggestion?</label>
+  <input type="checkbox" id="toggle" style="transform: scale(1.5);">
+  <br><br>
+
+  <select id="improve" style="width: 300px; padding: 10px; background-color: #222; color: white; border: none; border-radius: 5px;">
+    <option>What could we improve?</option>
+    <option>Song Selection</option>
+    <option>Audio Quality</option>
+    <option>Recommendations</option>
+    <option>Other</option>
+  </select>
+  <br><br>
+
+  <textarea id="feedback" placeholder="Additional feedback (optional)" rows="4" cols="40"
+    style="background-color: #222; color: white; border: none; border-radius: 5px; padding: 10px;"></textarea>
+  <br><br>
+
+  <button style="background-color: #444; color: white; padding: 10px 20px; border: none; border-radius: 5px; margin-right: 10px;">Skip & Continue</button>
+  <button onclick="submitFeedback()" style="background-color: #6200ea; color: white; padding: 10px 20px; border: none; border-radius: 5px;">Submit Feedback</button>
+
+  <!-- Hidden message -->
+  <div id="thankYouMessage" style="margin-top: 30px; display: none; font-size: 1.2em; color: #1DB954;">
+    🎉 Thank you for your feedback!
+  </div>
+
+  <script>
+    function submitFeedback() {
+      document.getElementById("thankYouMessage").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>

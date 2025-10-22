@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #121212;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background: #181818;
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+nav ul li a:hover {
+    background: #222;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.search-bar {
+    width: 200px;
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    background: #222;
+    color: white;
+}
+
+.login-btn {
+    background: #512DFF;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.login-btn:hover {
+    background: #3a1dcf;
+}
+
+.container {
+    display: flex;
+    padding: 20px;
+}
+
+.sidebar {
+    width: 20%;
+    background: #181818;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.sidebar h2 {
+    font-size: 16px;
+}
+
+.tabs {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.tabs button {
+    background: #222;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.library-items {
+    margin-top: 10px;
+}
+
+.library-item {
+    padding: 10px;
+    background: #222;
+    margin: 5px 0;
+    border-radius: 5px;
+}
+
+main {
+    flex: 1;
+    padding: 0 20px;
+}
+
+.quick-access {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.artist {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.artist img {
+    width: 80px;
+    height: 80px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.albums {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.album {
+    background: #222;
+    padding: 15px;
+    border-radius: 10px;
+    width: 150px;
+    text-align: center;
+}
+
+.album img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.music-player {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: #181818;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.playing-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.playing-info img {
+    width: 40px;
+    height: 40px;
+    border-radius: 5px;
+}
+
+.progress-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.play-button {
+    background: #512DFF;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 50%;
+    cursor: pointer;
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personalized music suggestion search</title>
+</head>
+<body style="background-color: #121212; color: white; font-family: Arial, sans-serif; margin: 0; padding: 20px;">
+    <header style="background-color: #1E1E1E; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+        <div style="font-size: 1.5em; font-weight: bold;">🎵 Allen George</div>
+        <nav style="display: flex; flex-wrap: wrap;">
+            <a href="index.html" style="color: white; text-decoration: none; margin: 0 15px; font-weight: bold;">Home</a>
+            <a href="addfriends.html" style="color: white; text-decoration: none; margin: 0 15px; font-weight: bold;">Add Friends</a>
+            <a href="Searchpage.html" style="color: white; text-decoration: none; margin: 0 15px; font-weight: bold;">Recommendations</a>
+            <a href="ai music recomendation page.html" style="color: white; text-decoration: none; margin: 0 15px; font-weight: bold;">Suggestions</a>
+            <a href="feedback form.html" style="color: white; text-decoration: none; margin: 0 15px; font-weight: bold;">Feedback</a>
+        </nav>
+    </header>
+    
+    <input type="text" placeholder="Search for songs, artists, or playlists" 
+           style="width: 100%; padding: 10px; background-color: #1E1E1E; border: none; border-radius: 5px; color: white; margin-bottom: 10px;">
+    
+   
+    <div style="display: flex; gap: 10px; margin-bottom: 15px;">
+        <button style="background-color: #333; border: none; padding: 8px 15px; color: white; border-radius: 5px; cursor: pointer;">Genre</button>
+        <button style="background-color: #333; border: none; padding: 8px 15px; color: white; border-radius: 5px; cursor: pointer;">Mood</button>
+        <button style="background-color: #333; border: none; padding: 8px 15px; color: white; border-radius: 5px; cursor: pointer;">Year</button>
+        <button style="background-color: #333; border: none; padding: 8px 15px; color: white; border-radius: 5px; cursor: pointer;">Artist</button>
+    </div>
+
+   
+    <label style="display: flex; align-items: center; cursor: pointer;">
+        <input type="checkbox" style="margin-right: 10px;">
+        Only show songs I haven’t heard before
+    </label>
+
+    
+    <h3>Top Results</h3>
+    <div style="display: flex; gap: 15px; margin-bottom: 20px;">
+        <div style="background-color: #1E1E1E; padding: 10px; border-radius: 10px; text-align: center;">
+            <img src="artist1.jpg" alt="Song 1" style="width: 120px; height: 120px; border-radius: 5px;">
+            <p>Ocean Drive(Radio Edit)</p>
+            <p style="color: #b3b3b3;">Duke Dumont</p>
+        </div>
+        <div style="background-color: #1E1E1E; padding: 10px; border-radius: 10px; text-align: center;">
+            <img src="artist2.jpg" alt="Artist 1" style="width: 120px; height: 120px; border-radius: 5px;">
+            <p>Rihanna</p>
+            <p style="color: #b3b3b3;">Artist</p>
+        </div>
+    </div>
+
+   
+    <h3>Songs</h3>
+    <table style="width: 100%; border-collapse: collapse; background-color: #1E1E1E; border-radius: 10px; overflow: hidden;">
+        <tr style="background-color: #222; color: #b3b3b3;">
+            <th style="padding: 10px; text-align: left;">Title</th>
+            <th style="padding: 10px; text-align: left;">Artist</th>
+            <th style="padding: 10px; text-align: left;">Album</th>
+            <th style="padding: 10px; text-align: left;">Date Added</th>
+        </tr>
+        <tr>
+            <td style="padding: 10px;">Waiting on a Dream</td>
+            <td style="padding: 10px;">Empire of the Sun</td>
+            <td style="padding: 10px;">Walking on a Dream</td>
+            <td style="padding: 10px;">2022-05-15</td>
+        </tr>
+    </table>
+
+ 
+    <h3>Artists</h3>
+    <div style="display: flex; gap: 15px; margin-bottom: 20px;">
+        <div style="text-align: center;">
+            <img src="album5.jpg" alt="Adele" style="width: 80px; height: 80px; border-radius: 50%;">
+            <p>Adele</p>
+        </div>
+        <div style="text-align: center;">
+            <img src="album6.jpg" alt="Beyonce" style="width: 80px; height: 80px; border-radius: 50%;">
+            <p>Beyonce</p>
+        </div>
+    </div>
+
+
+    <h3>Playlists</h3>
+    <div style="display: flex; gap: 15px;">
+        <div style="background-color: #1E1E1E; padding: 10px; border-radius: 10px; text-align: center;">
+            <img src="album7.jpg" alt="Indie Pop Mix" style="width: 120px; height: 120px; border-radius: 5px;">
+            <p>Indie Pop Mix</p>
+            <p style="color: #b3b3b3;">SoundMix</p>
+        </div>
+        <div style="background-color: #1E1E1E; padding: 10px; border-radius: 10px; text-align: center;">
+            <img src="album2.jpg" alt="Feel Good Vibes" style="width: 120px; height: 120px; border-radius: 5px;">
+            <p>Feel Good Vibes</p>
+            <p style="color: #b3b3b3;">Sophia Carter</p>
+        </div>
+    </div>
+
+</body>
+
+</html>
